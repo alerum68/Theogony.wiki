@@ -40,17 +40,17 @@ Use the table below to navigate directly to the concepts, workflows, data portab
 
 | Category | Page Title & Description | Target Audience | Direct Link |
 | :--- | :--- | :--- | :--- |
-| **Architecture** | **System Architecture Overview**: High-level technical overview of Theogony's local-first architecture, Tauri backend, SQLite storage, and crate organization. | Developers & Power Users | [System Architecture Overview](/openwiki/architecture/system-overview.md) |
-| **Concepts** | **Evidence-First Philosophy & GPS Standards**: Explains how Theogony implements the Genealogical Proof Standard through structured evidence correlation. | Researchers & Users | [Evidence-First Philosophy](/openwiki/concepts/evidence-first-philosophy.md) |
-| **Workflows** | **Navigating the Interface**: Guides users through the main user interface components and layout of Theogony. | New Users | [Navigating the Interface](/openwiki/workflows/navigating-the-interface.md) |
-| **Workflows** | **Adding and Citing Facts**: Step-by-step instructions for recording genealogical assertions with surety ratings and citations. | Researchers & Users | [Adding and Citing Facts](/openwiki/workflows/adding-and-citing-facts.md) |
+| **Architecture** | **System Architecture Overview**: High-level technical overview of Theogony's local-first architecture, Tauri backend, SQLite storage, and crate organization. | Developers & Power Users | [System Architecture Overview](Architecture-System-Overview) |
+| **Concepts** | **Evidence-First Philosophy & GPS Standards**: Explains how Theogony implements the Genealogical Proof Standard through structured evidence correlation. | Researchers & Users | [Evidence-First Philosophy](Concepts-Evidence-First-Philosophy) |
+| **Workflows** | **Navigating the Interface**: Guides users through the main user interface components and layout of Theogony. | New Users | [Navigating the Interface](Workflows-Navigating-The-Interface) |
+| **Workflows** | **Adding and Citing Facts**: Step-by-step instructions for recording genealogical assertions with surety ratings and citations. | Researchers & Users | [Adding and Citing Facts](Workflows-Adding-And-Citing-Facts) |
 <!-- openwiki: broken internal link [/openwiki/workflows/family-structures.md] file "/openwiki/workflows/family-structures.md" does not exist. Fix the href or restore the target, then delete this comment. -->
-| **Workflows** | **Working with Family Structures**: Guide on establishing and managing parent-child relationships, spouses, and custom family attributes. | Researchers & Users | [Working with Family Structures](/openwiki/workflows/family-structures.md) |
+| **Workflows** | **Working with Family Structures**: Guide on establishing and managing parent-child relationships, spouses, and custom family attributes. | Researchers & Users | [Working with Family Structures](Workflows-Family-Structures) |
 <!-- openwiki: broken internal link [/openwiki/operations/review-queue.md] file "/openwiki/operations/review-queue.md" does not exist. Fix the href or restore the target, then delete this comment. -->
-| **Operations** | **Review Queue & Persona Resolution**: Guide on clearing unattached extracted personas and reconciling multi-source individual claims. | Researchers & Users | [Review Queue & Persona Resolution](/openwiki/operations/review-queue.md) |
-| **Operations** | **Edit History & Selective Revert**: Explains how to navigate the audit log and safely execute selective reverts without data loss. | Researchers & Users | [Edit History & Selective Revert](/openwiki/operations/edit-history-and-revert.md) |
-| **Integrations** | **GEDCOM Portability & Interchange**: Reference for importing and exporting standard GEDCOM files and preserving vendor extensions. | All Users | [GEDCOM Portability](/openwiki/integrations/gedcom-portability.md) |
-| **Integrations** | **Database Backups & Lossless Packages**: Guide for creating secure database backups (`.theb`) and lossless portability packages (`.tgpkg`). | All Users | [Database Backups & Packages](/openwiki/integrations/backups-and-packages.md) |
+| **Operations** | **Review Queue & Persona Resolution**: Guide on clearing unattached extracted personas and reconciling multi-source individual claims. | Researchers & Users | [Review Queue & Persona Resolution](Operations-Review-Queue) |
+| **Operations** | **Edit History & Selective Revert**: Explains how to navigate the audit log and safely execute selective reverts without data loss. | Researchers & Users | [Edit History & Selective Revert](Operations-Edit-History-And-Revert) |
+| **Integrations** | **GEDCOM Portability & Interchange**: Reference for importing and exporting standard GEDCOM files and preserving vendor extensions. | All Users | [GEDCOM Portability](Integrations-GEDCOM-Portability) |
+| **Integrations** | **Database Backups & Lossless Packages**: Guide for creating secure database backups (`.theb`) and lossless portability packages (`.tgpkg`). | All Users | [Database Backups & Packages](Integrations-Backups-And-Packages) |
 
 ---
 

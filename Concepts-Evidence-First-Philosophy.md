@@ -68,6 +68,6 @@ When multiple source documents provide conflicting claims about an individual (s
 ## Related Guides
 
 <!-- openwiki: broken internal link [/openwiki/operations/review-queue.md] file "/openwiki/operations/review-queue.md" does not exist. Fix the href or restore the target, then delete this comment. -->
-- Review unattached personas and resolve conflicts in the [Review Queue](/openwiki/operations/review-queue.md).
-- Learn how to record surety ratings and attach sources in [Adding and Citing Facts](/openwiki/workflows/adding-and-citing-facts.md).
-- Get started quickly with [Quickstart](/openwiki/quickstart.md).
+- Review unattached personas and resolve conflicts in the [Review Queue](Operations-Review-Queue).
+- Learn how to record surety ratings and attach sources in [Adding and Citing Facts](Workflows-Adding-And-Citing-Facts).
+- Get started quickly with [Quickstart](Quickstart).

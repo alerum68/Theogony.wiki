@@ -82,7 +82,7 @@ graph TD
 
 ## Related Guides
 
-- Learn about Theogony's underlying methodology in [Evidence-First Philosophy & GPS Standards](/openwiki/concepts/evidence-first-philosophy.md).
+- Learn about Theogony's underlying methodology in [Evidence-First Philosophy & GPS Standards](Concepts-Evidence-First-Philosophy).
 <!-- openwiki: broken internal link [/openwiki/workflows/family-structures.md] file "/openwiki/workflows/family-structures.md" does not exist. Fix the href or restore the target, then delete this comment. -->
-- Manage family connections and relationships in [Family Structures](/openwiki/workflows/family-structures.md).
-- Learn how to navigate screens and panels in [Navigating the Interface](/openwiki/workflows/navigating-the-interface.md).
+- Manage family connections and relationships in [Family Structures](Workflows-Family-Structures).
+- Learn how to navigate screens and panels in [Navigating the Interface](Workflows-Navigating-The-Interface).

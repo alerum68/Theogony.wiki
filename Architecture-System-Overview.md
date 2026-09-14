@@ -26,7 +26,7 @@ generated: { by: "openwiki/0.5.1", at: "2026-09-14T02:32:10.041Z" }
 
 Theogony is a local-first genealogy desktop application built with a robust multi-tier Rust backend and a modern React frontend. Designed around data ownership, privacy, and genealogical rigor, the application runs entirely offline using Tauri, SQLite, and a domain-driven crate architecture.
 
-This page is part of the OpenWiki documentation hub; for a complete task-routing map of all pages and concepts, consult the [Theogony Quickstart Hub](/openwiki/quickstart.md).
+This page is part of the OpenWiki documentation hub; for a complete task-routing map of all pages and concepts, consult the [Theogony Quickstart Hub](Quickstart).
 
 ```mermaid
 graph TD
