@@ -3,9 +3,6 @@ type: concept
 title: Data Portability & GEDCOM Interchange
 description: Comprehensive reference on GEDCOM 5.5.1 and GEDCOM 7 import/export, complete database backups (.theb), and lossless data packages (.tgpkg).
 tags: [gedcom, porting, backup, interchange, data-portability, vendors]
-verified:
-  - by: openwiki/0.5.1
-    at: 2026-09-15T13:41:43.525Z
 ---
 
 # Data Portability & GEDCOM Interchange

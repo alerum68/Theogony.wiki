@@ -3,9 +3,6 @@ type: concept
 title: Evidence-First Philosophy & GPS Standards
 description: Explains the core genealogical model and adherence to the Genealogical Proof Standard.
 tags: [evidence-first, genealogy, gps, personas, assertions, conflict-handling, architecture]
-verified:
-  - by: openwiki/0.5.1
-    at: 2026-09-14T23:35:26.272Z
 ---
 
 # Evidence-First Philosophy & GPS Standards

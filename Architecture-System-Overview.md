@@ -3,9 +3,6 @@ type: architecture
 title: System Overview & Architecture
 description: Comprehensive architectural overview of Theogony's local-first genealogy platform, crate layout, Tauri desktop shell, and persistence spine.
 tags: [architecture, rust, tauri, react, sqlite, crates, system-overview]
-verified:
-  - by: openwiki/0.5.1
-    at: 2026-09-14T05:02:07.309Z
 ---
 
 # System Overview & Architecture
