@@ -5,7 +5,7 @@ description: High-level architectural overview of Theogony's local-first genealo
 tags: [architecture, rust, tauri, react, sqlite, crates, system-overview]
 verified:
   - by: openwiki/0.5.1
-    at: 2026-09-16T00:17:51.120Z
+    at: 2026-09-16T00:44:29.325Z
 sources:
   - id: openwiki-source-651d1fb6c9e49916a916ab51
     resource: repo://Cargo.toml

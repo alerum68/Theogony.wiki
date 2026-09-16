@@ -1,23 +1,26 @@
 ---
 type: concept
 title: Evidence-First Philosophy & GPS Standards
-description: Explains the core genealogical model and adherence to the Genealogical Proof Standard.
+description: Core philosophical framework and genealogical proof standard implementation in Theogony.
 tags: [evidence-first, genealogy, gps, personas, assertions, conflict-handling, architecture]
+verified:
+  - by: openwiki/0.5.1
+    at: 2026-09-16T00:44:29.325Z
 ---
 
 # Evidence-First Philosophy & GPS Standards
 
-Theogony is built upon an **evidence-first genealogical model** inspired by Elizabeth Shown Mills's *Evidence Explained* methodology and the **Genealogical Proof Standard (GPS)** formulated by the Board for Certification of Genealogists (BCG). Rather than treating a family tree as a collection of mutable entity records (where a user overwrites birth dates or parent links directly), Theogony separates raw historical source material, extracted actors (*personas*), asserted claims, and concluded historical individuals and families.
+Theogony is built upon an **evidence-first genealogical model** inspired by Elizabeth Shown Mills's *Evidence Explained* methodology and the **Genealogical Proof Standard (GPS)** formulated by the Board for Certification of Genealogists (BCG). Rather than treating a family tree as a collection of mutable entity records where users overwrite birth dates or parent links directly, Theogony strictly separates raw source documents, extracted actors (*personas*), asserted claims, and concluded historical individuals and families.
 
 ---
 
 ## The Evidence-First Data Model Hierarchy
 
-The data architecture moves deliberately from uninterpreted historical artifacts to conclusive genealogical conclusions through four primary layers:
+The data architecture moves deliberately from uninterpreted historical artifacts to conclusive genealogical conclusions across four primary layers:
 
 1. **Source Documents & Citations (`SourceDocument`, `Citation`)**
    - Represents physical or digital archival records, books, census pages, vital records, or DNA test kits.
-   - Each source document contains specific citations (page references, transcriptions, and footnote texts) linked to assertions or personas via citation links.
+   - Each source document contains specific citations (page references, transcriptions, and footnote texts) linked to assertions, facts, or personas via citation links.
 
 2. **Extracted Personas (`Persona`, `PersonaName`, `PersonaParent`, `PersonaSpouse`)**
    - Represents an unlinked individual as they appear within a specific source document.
@@ -26,7 +29,7 @@ The data architecture moves deliberately from uninterpreted historical artifacts
 
 3. **Assertions (`Assertion`)**
    - Represents specific claims made by a persona or source regarding facts (birth, death, residence, occupation) or names.
-   - Assertions carry explicit **surety** ratings (e.g., primary, secondary, questionable) and **status** attributes.
+   - Assertions carry explicit **surety** ratings (e.g., primary, secondary, questionable) and operational **status** attributes.
 
 4. **Concluded Individuals and Families (`Individual`, `Family`)**
    - Represents the genealogist's synthesized conclusions—the canonical historical individuals and family units established by exhaustively analyzing and correlating underlying assertions across multiple sources.
@@ -65,7 +68,7 @@ Genealogical research frequently encounters contradictory evidence—such as con
   - `disputed`: A conflicting claim that challenges an existing conclusion or active assertion, retained for transparent analysis rather than deleted.
   - `rejected`: A claim evaluated and formally rejected under GPS scrutiny.
   - `proposed`: Hypothesis or AI-suggested claims awaiting review.
-- **Audit Trails:** All modifications are recorded in immutable edit logs and revision structures, ensuring complete traceability of analytical decisions.
+- **Audit Trails:** All modifications are recorded in immutable edit logs and revision structures, ensuring complete traceability of analytical decisions without destroying competing claims.
 
 ---
 
