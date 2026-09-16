@@ -5,15 +5,7 @@ description: High-level architectural overview of Theogony's local-first genealo
 tags: [architecture, rust, tauri, react, sqlite, crates, system-overview]
 verified:
   - by: openwiki/0.5.1
-    at: 2026-09-16T00:44:29.325Z
-sources:
-  - id: openwiki-source-651d1fb6c9e49916a916ab51
-    resource: repo://Cargo.toml
-  - id: openwiki-source-a2371d6362e5db4bc834ad03
-    resource: repo://CLAUDE.md
-  - id: openwiki-source-61c917696a7dbf739bd28821
-    resource: repo://theogony-domain/src/lib.rs
-generated: { by: "openwiki/0.5.1", at: "2026-09-16T00:17:51.120Z" }
+    at: 2026-09-16T00:58:10.796Z
 ---
 
 # System Overview
@@ -91,5 +83,5 @@ The Rust workspace (`Cargo.toml`) is organized into specialized crates that enfo
 Theogony is engineered specifically as a desktop-native application with a strong local-first guarantee:
 
 - **Local-First Storage:** Every family tree is stored in a self-contained SQLite database file equipped with WAL mode, foreign key enforcement, and explicit migration paths, ensuring instant local startup, zero server dependency, and robust backup/restore capabilities (`.tgpkg`).
-- **Tauri Commands & IPC:** All operations that the UI can perform are defined as plain Rust functions over `AppState` inside `theogony-app/src/commands/`. The macro-driven command system (`commands!`) generates both Tauri IPC adapters and HTTP router entries from a single source of truth, avoiding drift.
+- **Tauri Commands & IPC:** All operations that the UI can perform are defined as plain Rust functions over `AppState` inside `theogony-app/src/commands/`. The macro-driven command system generates Tauri IPC adapters and routing entries from a single source of truth, avoiding drift.
 - **SQLite Backing:** The persistence layer (`theogony-db-sqlite`) wraps Rusqlite connections with reader pools and exclusive writer locks, implementing robust transaction management, hypothesis branching, and change history logs.
