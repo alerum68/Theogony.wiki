@@ -1,11 +1,22 @@
 ---
 type: architecture
-title: System Overview & Architecture
-description: Comprehensive architectural overview of Theogony's local-first genealogy platform, crate layout, Tauri desktop shell, and persistence spine.
+title: System Overview
+description: High-level architectural overview of Theogony's local-first genealogy platform, crate layout, Tauri desktop shell, and persistence spine.
 tags: [architecture, rust, tauri, react, sqlite, crates, system-overview]
+verified:
+  - by: openwiki/0.5.1
+    at: 2026-09-16T00:17:51.120Z
+sources:
+  - id: openwiki-source-651d1fb6c9e49916a916ab51
+    resource: repo://Cargo.toml
+  - id: openwiki-source-a2371d6362e5db4bc834ad03
+    resource: repo://CLAUDE.md
+  - id: openwiki-source-61c917696a7dbf739bd28821
+    resource: repo://theogony-domain/src/lib.rs
+generated: { by: "openwiki/0.5.1", at: "2026-09-16T00:17:51.120Z" }
 ---
 
-# System Overview & Architecture
+# System Overview
 
 Theogony is a high-performance, local-first genealogy desktop application engineered for rigorous evidence analysis, multi-user interchange, and historical family tree research. Built around a robust Rust backend and a native-feeling React/TypeScript desktop UI via Tauri, Theogony separates pure domain logic, persistence, and GEDCOM interchange into discrete crates while guaranteeing ACID-compliant SQLite storage.
 
@@ -52,7 +63,7 @@ graph TD
 
 ## Crate Structure
 
-The Rust workspace (`Cargo.toml`) is divided into six specialized crates:
+The Rust workspace (`Cargo.toml`) is organized into specialized crates that enforce separation of concerns:
 
 1. **`theogony-domain`**
    - **Purpose:** Pure domain models, record structs (`Individual`, `Family`, `Fact`, `Citation`, `SourceDocument`, `Place`, `Repository`), IDs, and error enums.
@@ -75,10 +86,10 @@ The Rust workspace (`Cargo.toml`) is divided into six specialized crates:
 
 ---
 
-## Local-First Desktop Application Architecture
+## Local-First Storage, Tauri Commands, and SQLite Backing
 
-Theogony is engineered specifically as a desktop-native application:
+Theogony is engineered specifically as a desktop-native application with a strong local-first guarantee:
 
-- **Desktop Shell (Tauri):** Combines a lightweight Rust binary hosting system state with a modern web frontend.
-- **Frontend (`ui/`):** Built with Vite, React, TypeScript, Fluent UI v9, and TanStack Virtual. It provides a dense, native-feeling workspace with dockable panels, tree views, and evidence inspectors. TypeScript bindings in `ui/src/api/generated/` are automatically generated from Rust types using `ts-rs` and checked in CI via `scripts/check-bindings.sh`.
-- **Persistence Spine (SQLite):** Each family tree is stored in a self-contained SQLite database file equipped with WAL mode, foreign key enforcement, and explicit migration paths, ensuring instant local startup, zero server dependency, and robust backup/restore capabilities (`.tgpkg`).
+- **Local-First Storage:** Every family tree is stored in a self-contained SQLite database file equipped with WAL mode, foreign key enforcement, and explicit migration paths, ensuring instant local startup, zero server dependency, and robust backup/restore capabilities (`.tgpkg`).
+- **Tauri Commands & IPC:** All operations that the UI can perform are defined as plain Rust functions over `AppState` inside `theogony-app/src/commands/`. The macro-driven command system (`commands!`) generates both Tauri IPC adapters and HTTP router entries from a single source of truth, avoiding drift.
+- **SQLite Backing:** The persistence layer (`theogony-db-sqlite`) wraps Rusqlite connections with reader pools and exclusive writer locks, implementing robust transaction management, hypothesis branching, and change history logs.
