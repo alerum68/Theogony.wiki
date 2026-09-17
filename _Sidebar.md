@@ -5,3 +5,7 @@
   * [Evidence-First Philosophy & GPS Standards](Concepts-Evidence-First-Philosophy)
 * Integrations
   * [Data Portability & GEDCOM Interchange](Integrations-GEDCOM-Portability)
+* Operations
+  * [Review Queue and Audit History](Operations-Review-And-Audit)
+* Workflows
+  * [Workflows User Workflows](Workflows-User-Workflows)
