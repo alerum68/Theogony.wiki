@@ -1,4 +1,5 @@
 * [Home](Home)
+* [Theogony OpenWiki Quickstart](Quickstart)
 * Architecture
   * [System Overview](Architecture-System-Overview)
 * Concepts
