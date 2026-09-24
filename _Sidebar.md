@@ -1,7 +1,7 @@
 * [Home](Home)
 * [Theogony Quickstart & Navigation Guide](Quickstart)
 * Architecture
-  * [System Overview & Architecture](Architecture-System-Overview)
+  * [System Overview](Architecture-System-Overview)
 * Concepts
   * [Evidence-First Philosophy & GPS Standards](Concepts-Evidence-First-Philosophy)
 * Integrations
