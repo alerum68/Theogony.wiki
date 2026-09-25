@@ -5,7 +5,7 @@
 * Concepts
   * [Evidence-First Philosophy & GPS Standards](Concepts-Evidence-First-Philosophy)
 * Integrations
-  * [Data Portability & GEDCOM Interchange](Integrations-GEDCOM-Portability)
+  * [GEDCOM Portability & Data Interchange](Integrations-GEDCOM-Portability)
 * Operations
   * [Review, Audit & Selective Revert](Operations-Review-And-Audit)
 * Workflows
