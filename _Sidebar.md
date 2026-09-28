@@ -7,6 +7,6 @@
 * Integrations
   * [GEDCOM Portability & Data Interchange](Integrations-GEDCOM-Portability)
 * Operations
-  * [Review, Audit & Selective Revert](Operations-Review-And-Audit)
+  * [Data Hygiene & Auditability](Operations-Review-And-Audit)
 * Workflows
   * [Workflows User Workflows](Workflows-User-Workflows)
